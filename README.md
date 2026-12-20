@@ -1,4 +1,4 @@
-# Adventureworks-sales-dashboard-powerbi
+# Adventureworks-sales-dashboard-Power BI
 Two-page Power BI sales report on AdventureWorks 2017 data with a purple theme: sales performance, product and customer insights, built with a star-schema model and DAX measures.
 
 # AdventureWorks Sales Dashboard (Power BI)
